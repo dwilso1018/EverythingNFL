@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="58137484872c9e10ee0c322d0ebb35ca" label="NFL Teams" max_length="40" name="x_getzo_everything_nfl_teams" type="collection">
+        <element label="Nickname" max_length="40" name="nickname" type="string"/>
+        <element label="City" max_length="40" name="city" type="string"/>
+        <element label="Conference" max_length="32" name="conference" reference="x_getzo_everything_nfl_conference" type="reference"/>
+        <element calculation="(function calculatedFieldValue(current) {&#13;&#10;&#13;&#10;&#9;// Add your code here&#13;&#10;&#9;return current.city + &quot; &quot; + current.nickname;  // return the calculated value&#13;&#10;&#13;&#10;})(current);" display="true" label="Team Name" max_length="80" name="team_name" type="string" virtual="true"/>
+        <index name="index">
+            <element name="conference"/>
+        </index>
+    </element>
+</database>

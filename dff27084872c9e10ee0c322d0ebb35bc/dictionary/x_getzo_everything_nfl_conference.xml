@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="80e374c4872c9e10ee0c322d0ebb35fa" label="NFL Conference" max_length="40" name="x_getzo_everything_nfl_conference" type="collection">
+        <element choice="1" display="true" label="Conference" max_length="40" name="conference" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="AFC" sequence="100" value="AFC"/>
+                <element inactive_on_update="false" label="NFC" sequence="200" value="NFC"/>
+            </choice>
+        </element>
+    </element>
+</database>
